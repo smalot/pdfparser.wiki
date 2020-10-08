@@ -1,5 +1,4 @@
 # Composer
-## Using Composer
 Add PDFParser to your composer.json file :
 ```
 {
