@@ -1,4 +1,5 @@
 PdfParser, a standalone PHP library, provides various tools to extract data from a PDF file.
+
 Currently, secured documents are not supported.
 
 This Library is still under active development. As a result, users must expect BC breaks when using the master version.
