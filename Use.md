@@ -1,5 +1,5 @@
 This sample will parse all the pdf file and extract text from each page.
-```
+```php
 <?php
  
 // Include Composer autoloader if not already done.
@@ -15,7 +15,7 @@ echo $text;
 ?>
 ```
 You can too extract text from each page handly or for a specific page.
-```
+```php
 <?php
  
 // Include Composer autoloader if not already done.
@@ -36,7 +36,7 @@ foreach ($pages as $page) {
 ?>
 ```
 Here a sample code to extract metadata from document (Author, Creator, CreationDate, ...).
-```
+```php
 <?php
  
 // Include Composer autoloader if not already done.
