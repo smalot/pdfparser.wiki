@@ -1,4 +1,4 @@
-Run Atoum unit tests (with code coverage - if xdebug installed) :
+Run [Atoum](https://github.com/atoum/atoum) unit tests (with code coverage - if xdebug installed) :
 
 ```
 $ vendor/bin/atoum -d vendor/smalot/pdfparser/src/Smalot/PdfParser/Tests/
