@@ -1,6 +1,6 @@
 # Composer
 Add PDFParser to your composer.json file :
-```
+```json
 {
     "require": {
         "smalot/pdfparser": "*"
@@ -23,7 +23,7 @@ $ composer update
 This command will download any dependencies (Atoum library) and create the 'autoload.php' file.
 
 Now create a new file with this content, in the same folder :
-```
+```php
 <?php
  
 // Include 'Composer' autoloader.
@@ -42,7 +42,7 @@ include 'vendor/autoload.php';
  
  The `../vendor/autoload.php` gets generated when we use composer and we include it in our scripts for PdfParser access. If we wish to freeze our install and manage it without using Composer, this said file can be created to have the following:
  
- ```
+ ```php
  <?php
  /**
   * this file acts as vendor/autoload.php
@@ -138,7 +138,7 @@ include 'vendor/autoload.php';
  
  We can now create a `test.php` in the deployment folder (`pdfdemos` here) with:
  
- ```
+ ```php
  <?php
  include "../vendor/autoload.php";
  
