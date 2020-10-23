@@ -1,4 +1,4 @@
-Run [PHPUnit](https://github.com/phpunit/phpunit) unit tests (with code coverage - if xdebug installed) :
+Run [PHPUnit](https://github.com/sebastianbergmann/phpunit) unit tests (with code coverage - if xdebug installed) :
 
 ```
 $ vendor/bin/simple-phpunit --coverage-html coverage
