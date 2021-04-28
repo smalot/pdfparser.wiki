@@ -7,7 +7,7 @@ This Library is still under active development. As a result, users must expect B
 This project is supported by [Actualys](http://www.actualys.com/).
 
 # Prerequisites
-This library requires **PHP 5.6** (since [v0.15.1](https://github.com/smalot/pdfparser/releases/tag/v0.15.1)).
+This library requires **PHP 8.0** (since [v1.0.0](https://github.com/smalot/pdfparser/releases/tag/v1.0.0)).
 
 PDFParser is built on top of TCPDF parser.
 
