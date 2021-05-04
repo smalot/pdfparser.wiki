@@ -2,9 +2,6 @@ This sample will parse all the pdf file and extract text from each page.
 ```php
 <?php
  
-// Include Composer autoloader if not already done.
-include 'vendor/autoload.php';
- 
 // Parse pdf file and build necessary objects.
 $parser = new \Smalot\PdfParser\Parser();
 $pdf    = $parser->parseFile('document.pdf');
@@ -17,10 +14,7 @@ echo $text;
 You can too extract text from each page handly or for a specific page.
 ```php
 <?php
- 
-// Include Composer autoloader if not already done.
-include 'vendor/autoload.php';
- 
+  
 // Parse pdf file and build necessary objects.
 $parser = new \Smalot\PdfParser\Parser();
 $pdf    = $parser->parseFile('document.pdf');
@@ -38,9 +32,6 @@ foreach ($pages as $page) {
 Here a sample code to extract metadata from document (Author, Creator, CreationDate, ...).
 ```php
 <?php
- 
-// Include Composer autoloader if not already done.
-include 'vendor/autoload.php';
  
 // Parse pdf file and build necessary objects.
 $parser = new \Smalot\PdfParser\Parser();
