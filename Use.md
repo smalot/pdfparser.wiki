@@ -50,3 +50,4 @@ foreach ($details as $property => $value) {
  
 ?>
 ```
+Note: The demo also uses the [nl2br](https://www.php.net/manual/en/function.nl2br.php) function. This function helps in maintaining a similar line layout in the pdf file.
