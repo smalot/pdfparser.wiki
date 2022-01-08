@@ -51,3 +51,18 @@ foreach ($details as $property => $value) {
 ?>
 ```
 Note: The demo also uses the [nl2br](https://www.php.net/manual/en/function.nl2br.php) function. This function helps in maintaining a similar line layout in the pdf file.
+
+## Config
+
+To manipulate the behavior of the parser, you can pass a `Config` object to the constructor of the parser.
+```php
+
+$config = new \Smalot\PdfParser\Config();
+$config->setFontSpaceLimit(-60);
+$config->setRetainImageContent(false);
+
+$parser = new \Smalot\PdfParser\Parser([], $config);
+$pdf    = $parser->parseFile('document.pdf');
+ 
+$text = $pdf->getText();
+```
