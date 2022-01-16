@@ -1,5 +1,3 @@
-# Developers
-
 ## .editorconfig
 
 Please make sure your editor uses our `.editorconfig` file. It contains rules about our coding styles.
