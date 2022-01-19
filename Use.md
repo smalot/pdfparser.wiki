@@ -60,6 +60,7 @@ To manipulate the behavior of the parser, you can pass a `Config` object to the 
 $config = new \Smalot\PdfParser\Config();
 $config->setFontSpaceLimit(-60);
 $config->setRetainImageContent(false);
+$config->setHorizontalOffset('');
 
 $parser = new \Smalot\PdfParser\Parser([], $config);
 $pdf    = $parser->parseFile('document.pdf');
